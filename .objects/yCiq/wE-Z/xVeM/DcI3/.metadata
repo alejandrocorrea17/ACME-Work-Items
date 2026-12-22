@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Toggle navigation ACME …",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "DcI3lVWJlUSZ47b2BBewmQ",
+  "Reference": "cPLW7oafpkCP0waJTCzrTw/DcI3lVWJlUSZ47b2BBewmQ",
+  "ParentRef": "cPLW7oafpkCP0waJTCzrTw/xVeMyfa9nECHuZT-nqZd6g",
+  "Created": "2026-12-22T21:45:28.5582913Z",
+  "Updated": "2026-12-22T21:45:28.5582913Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

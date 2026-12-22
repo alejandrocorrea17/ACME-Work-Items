@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ohF_q6RiaUiUPVV1hNkcww" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com" DesignTimeRectangle="9, 160, 1901, 989" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BODY' visibleinnertext='ACME System 1&amp;#xA;Home&amp;#xA;Switch to new theme&amp;#xA;Log Out&amp;#xA;Dashboard&amp;#xA;Home Dashboard&amp;#xA;Welcome, alejocorrea17@gmail.com to System 1.&amp;#xA;&amp;#xA;If this is your first time logging in, please make sure to go to User Options -&amp;gt; Reset Test Data&amp;#xA;&amp;#xA; User options&amp;#xA; Work Items&amp;#xA; Accounts&amp;#xA; Checks&amp;#xA; Vendors&amp;#xA; Invoices&amp;#xA; Internal Invoices&amp;#xA; Reports&amp;#xA; Students&amp;#xA; Health Care&amp;#xA; Employees&amp;#xA; Bank&amp;#xA; Customer Service&amp;#xA;&amp;#xA;Copyright © 2026 ACME Systems' /&gt;" Guid="ae8d7527-1ddd-4e10-b9e4-0731f5d8f6f0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5c2cd285a43482263ba83942eaf42c37.jpg" xmlns="">0uFiQ3PXe3UCUoevH4arkmA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
